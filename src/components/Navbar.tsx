@@ -17,7 +17,7 @@ function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-black bg-[#fffdf7]/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-2 border-black bg-[var(--brand-surface)]/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-6">
         <nav className="hidden items-center gap-3 lg:flex">
           {navLinks.slice(0, 2).map(([label, href]) => (
@@ -55,7 +55,7 @@ function Navbar() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -16 }}
           transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
-          className="border-t-2 border-black bg-[#fffdf7] px-4 py-4 lg:hidden"
+          className="border-t-2 border-black bg-[var(--brand-surface)] px-4 py-4 lg:hidden"
         >
           <div className="grid gap-3">
             {navLinks.map(([label, href]) => (
